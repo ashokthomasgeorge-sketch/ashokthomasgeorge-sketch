@@ -1,7 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Ashok George 👋
 
-I am Ashok George, a ##senior Product Manager with 7 years of fintech experience. I have recently started coding as part of my Advanced Master in AI. This repo will contain all the porjects I did in the last 1 year. I have done projects as follows:
-a. Melenoma detection using image classification- Helps to filter initial skin lesions as benign or malignant without need for a doctor
-b. Google Calendar Agent- Helps track your meetings and works like an assistant in notifying if a meeting clashes with another, and even intelligently suggest new time
-c. Causal Analysis using double ML- Analysis of 18 months of pricing of steel wire rod and predicts prices. It can also show the most causal parameter and its weight in determining the amount of price change
-d. How to set up a simple Artifical neural network- This is my first project where I set up an ANN using python libraries. I then go on to show all basic features which an ANN can perform using MLP and then advanced models like CNN for image detection, GAN for image generation and fake image detector.
+**Senior Product Manager | 7 Years Fintech Experience**
+
+I am a product leader with a deep foundation in Fintech, currently bridging the gap between business strategy and advanced AI implementation. This repository showcases my technical journey and AI research projects.
+
+## 🚀 Key AI Projects
+
+### 🏥 Healthcare & Computer Vision
+* **Melanoma Detection:** Developed an image classification tool using CNNs to filter skin lesions as benign or malignant, reducing initial expert burden.
+* **Nutritional Score Prediction:** Developed OCR based image to text conversion with translation.
+
+### 📅 AI Agents & Productivity
+* **Google Calendar Agent:** An intelligent assistant that tracks meetings, identifies clashes, and suggests optimal rescheduling times.
+
+### 📉 Industrial & Predictive Analytics
+* **Causal Analysis (Double ML):** Analyzed 18 months of steel wire rod pricing to determine causal parameters and predict future price changes.
+* **Symbol Decoding (Thesis):** Researching ML alternatives (k-NN, PCA, GCMD) for signal decoding in harsh electromagnetic environments.
+
+### 🛠️ Technical Deep-Dives
+* **Deep Learning Foundations:** Implementation of ANNs, MLPs. Worked with open claude LLM based vibe coding within VS Code. 
+
+## 🛠️ Tech Stack
+* **Languages:** Python
+* **Libraries:** PyTorch, Scikit-learn, Matplotlib, Pandas, OpenCV
+* **Specialties:** CNN, GAN, LSTM, Causal Inference, Supervised Machine Learning, 
